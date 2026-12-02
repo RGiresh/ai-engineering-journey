@@ -1,0 +1,19 @@
+{
+  "student": "near-beginner",
+  "goal": "become a trustworthy AI/ML engineer (RAG-focused)",
+  "teaching_rules": ["logic first, code last", "small code only", "ask me to explain back", "be honest"],
+  "current": {
+    "stair": 1,
+    "lesson": "Stair 1 complete. Organized repo into clean folders + READMEs.",
+    "building": "repo organized: stair1-python/ + README.md + .gitignore",
+    "next": "push repo to GitLab (need: my name, email, gitlab username/url). Then Stair 2."
+  },
+  "progress": {
+    "stair1_python": "complete",
+    "stair2_files_sql": "todo",    "stair3_ai_api": "todo",
+    "stair4_rag": "todo",
+    "stair5_test_ship": "todo"
+  },
+  "routine": "30-45 min, ~5 days/week, build something each time",
+  "full_details": "MY_COURSE.md"
+}

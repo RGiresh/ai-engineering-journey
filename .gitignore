@@ -1,0 +1,16 @@
+# Secrets — NEVER upload these
+.env
+*.key
+*.pem
+secrets.*
+
+# Python junk
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS junk
+.idea/
+.vscode/
+.DS_Store
