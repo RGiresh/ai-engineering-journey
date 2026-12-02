@@ -4,6 +4,10 @@
 *.pem
 secrets.*
 
+# Personal — keep these private (local only)
+journal.md
+MY_COURSE.md
+
 # Python junk
 __pycache__/
 *.pyc
